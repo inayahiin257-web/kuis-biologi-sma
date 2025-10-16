@@ -16,10 +16,10 @@ const endTitle = document.getElementById('end-title');
 const endMessage = document.getElementById('end-message');
 const endImage = document.getElementById('end-image');
 
-// Data Kuis
+// Data Kuis (SUDAH DIPERBARUI)
 let questions = [
     {
-        question: "Seorang pria golongan darah A (heterozigot) menikah dengan wanita golongan darah B (heterozigot). Berapa persentase kemungkinan mereka memiliki anak golongan darah O?",
+        question: "Seorang pria dengan golongan darah A (heterozigot) menikah dengan seorang wanita dengan golongan darah B (heterozigot). Berapa persentase kemungkinan mereka memiliki anak dengan golongan darah O?",
         choice1: "75%",
         choice2: "50%",
         choice3: "25%",
@@ -27,7 +27,7 @@ let questions = [
         answer: 3,
     },
     {
-        question: "Pada tanaman ercis, alel biji bulat (B) dominan terhadap biji keriput (b). Jika tanaman Bb disilangkan dengan bb, rasio fenotipe keturunannya adalah...",
+        question: "Pada tanaman ercis, alel untuk biji bulat (B) dominan terhadap alel untuk biji keriput (b). Jika tanaman dengan genotipe Bb disilangkan dengan tanaman bergenotipe bb, bagaimana rasio fenotipe keturunannya?",
         choice1: "100% biji bulat",
         choice2: "3 bulat : 1 keriput",
         choice3: "1 bulat : 1 keriput",
@@ -45,13 +45,13 @@ let questions = [
     {
         question: "Hukum Mendel II (Asortasi Bebas) menyatakan bahwa alel-alel untuk sifat yang berbeda akan...",
         choice1: "Selalu diwariskan bersama",
-        choice2: "Memisah secara independen saat pembentukan gamet",
+        choice2: "Memisahkan secara independen saat pembentukan gamet",
         choice3: "Selalu menunjukkan kodominansi",
         choice4: "Menjadi resesif pada generasi F2",
         answer: 2,
     },
     {
-        question: "Kelinci hitam (HH) disilangkan dengan kelinci putih (hh). Jika hitam dominan, maka genotipe dari F1 adalah...",
+        question: "Kelinci berambut hitam (HH) disilangkan dengan kelinci berambut putih (hh). Jika sifat hitam dominan penuh terhadap putih, maka genotipe dari F1 (keturunan pertama) adalah...",
         choice1: "HH",
         choice2: "hh",
         choice3: "Hh",
@@ -59,9 +59,9 @@ let questions = [
         answer: 3,
     },
     {
-        question: "Fenomena di mana alel dominan tidak sepenuhnya menutupi alel resesif sehingga menghasilkan fenotipe campuran disebut...",
+        question: "Fenomena di mana alel dominan tidak sepenuhnya menutupi alel resesif, sehingga menghasilkan fenotipe antara (campuran), disebut...",
         choice1: "Kodominansi",
-        choice2: "Dominansi tidak sempurna",
+        choice2: "Dominansi tidak sempurna (Incomplete Dominance)",
         choice3: "Epistasis",
         choice4: "Pautan gen",
         answer: 2,
@@ -75,7 +75,7 @@ let questions = [
         answer: 2,
     },
     {
-        question: "Pada persilangan dihibrid antara dua individu F1 (BbKk), rasio fenotipe yang diharapkan pada F2 adalah...",
+        question: "Pada persilangan dihibrid antara tanaman ercis berbiji bulat-kuning (BBKK) dengan tanaman berbiji keriput-hijau (bbkk), F1 yang dihasilkan (BbKk) kemudian disilangkan sesamanya. Berapa rasio fenotipe yang diharapkan pada F2?",
         choice1: "3:1",
         choice2: "1:2:1",
         choice3: "9:3:3:1",
@@ -83,7 +83,7 @@ let questions = [
         answer: 3,
     },
     {
-        question: "Jika dua orang tua normal memiliki seorang anak albino (sifat resesif), maka genotipe kedua orang tuanya adalah...",
+        question: "Albinisme adalah kelainan genetik yang disebabkan oleh alel resesif (a). Jika dua orang tua normal (tidak albino) memiliki seorang anak yang albino, maka genotipe kedua orang tuanya adalah...",
         choice1: "AA dan AA",
         choice2: "AA dan Aa",
         choice3: "Aa dan Aa",
