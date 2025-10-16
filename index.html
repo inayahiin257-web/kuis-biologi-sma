@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petualangan Genetika</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="start-screen" class="screen">
+            <h1>Petualangan Genetika</h1>
+            <p>Ungkap Misteri Kode Kehidupan! Uji pengetahuanmu tentang pewarisan sifat dalam 10 tantangan seru.</p>
+            <button id="start-btn" class="btn">Mulai Petualangan!</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hidden">
+            <div id="hud">
+                <div id="progress">
+                    <p id="progressText" class="hud-prefix">Tantangan #1</p>
+                    <div id="progressBar">
+                        <div id="progressBarFull"></div>
+                    </div>
+                </div>
+                <div id="score">
+                    <p class="hud-prefix">Skor</p>
+                    <h1 class="hud-main-text" id="scoreText">0</h1>
+                </div>
+            </div>
+            <h2 id="question">Ini adalah teks pertanyaan?</h2>
+            <div id="choices-container">
+                <div class="choice-wrapper">
+                    <p class="choice-prefix">A</p>
+                    <p class="choice-text" data-number="1">Pilihan 1</p>
+                </div>
+                <div class="choice-wrapper">
+                    <p class="choice-prefix">B</p>
+                    <p class="choice-text" data-number="2">Pilihan 2</p>
+                </div>
+                <div class="choice-wrapper">
+                    <p class="choice-prefix">C</p>
+                    <p class="choice-text" data-number="3">Pilihan 3</p>
+                </div>
+                <div class="choice-wrapper">
+                    <p class="choice-prefix">D</p>
+                    <p class="choice-text" data-number="4">Pilihan 4</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="end-screen" class="screen hidden">
+            <img id="end-image" src="" alt="Medali Pencapaian" style="width: 120px; margin-bottom: 15px;">
+            <h1 id="end-title">GELAR PENCAPAIAN</h1>
+            <h3 id="finalScoreText">Skor Akhirmu: 0</h3>
+            <p id="end-message">Ini adalah pesan akhir berdasarkan skormu.</p>
+            <button id="restart-btn" class="btn">Ulangi Tantangan</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
